@@ -1,0 +1,130 @@
+/* Fondo y centrado */
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #e6ede42d, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #111;
+}
+
+/* Contenedor principal */
+.login-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Tarjeta del login */
+.login-card {
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  max-width: 850px;
+  width: 100%;
+}
+
+/* Parte izquierda */
+.login-left {
+  flex: 1;
+  padding: 50px 40px;
+  background: #e6ede4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4d6b52;
+  font-weight: 700;
+}
+
+.login-left p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Parte derecha */
+.login-right {
+  flex: 1;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 25px;
+  border-radius: 50%;
+  border: 3px solid #4d6b52;
+  object-fit: cover;
+}
+
+/* Formulario */
+form {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  background: #fff;
+  border: 1px solid #4d6b52;
+  box-shadow: 0 0 6px rgba(77, 107, 82, 0.3);
+  outline: none;
+}
+
+/* Botón */
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4d6b52;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #37513d;
+}
+
+/* Footer del login */
+.footer {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #666;
+}
+
+.footer a {
+  color: #4d6b52;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
