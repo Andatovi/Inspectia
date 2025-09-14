@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inspectia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo + Inicio (izquierda) -->
+      <div class="logo">
+        <img src="assets/logo.png" alt="Logo Inspectia">
+        <span class="logo-text">Inicio</span>
+      </div>
+
+      <!-- Menú (derecha) -->
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#">Servicios Clave</a></li>
+          <li><a href="#">Contáctenos</a></li>
+          <li><a href="#">Más Opciones ▼</a></li>
+        </ul>
+        <div class="actions">
+          <a href="#" class="btn-outline">Login</a>
+          <a href="#" class="btn-filled">Registrarme</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Inspecciones de Calidad para tu Tranquilidad</h1>
+      <p class="lead">
+        En Inspectia, nos especializamos en ofrecer servicios de inspección precisos.
+        Nuestro enfoque en la gestión de hallazgo garantiza que cada detalle sea documentado y analizado para ti.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-filled">Descubre</a>
+        <a href="#" class="btn-outline">Contáctanos</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="assets/personas.jpg" alt="Personas trabajando en inspección">
+    </div>
+  </section>
+
+  <section class="hallazgo-module">
+  <div class="hallazgo-header">
+    <span class="hallazgo-icon" aria-hidden="true">🔍</span>
+    <h2>Reporte de Hallazgos</h2>
+  </div>
+  <p>
+    Complete los campos para registrar un hallazgo y adjunte una evidencia fotográfica.
+  </p>
+  <form class="hallazgo-form">
+    <div class="hallazgo-fields">
+      <div class="hallazgo-group">
+        <textarea 
+          class="hallazgo-input"
+          placeholder="Descripción del hallazgo"
+          aria-label="Descripción del hallazgo"></textarea>
+        <label>Descripción del hallazgo</label>
+      </div>
+      <div class="hallazgo-group">
+        <textarea 
+          class="hallazgo-input"
+          placeholder="Acciones recomendadas"
+          aria-label="Acciones recomendadas"></textarea>
+        <label>Acciones recomendadas</label>
+      </div>
+    </div>
+    <div class="hallazgo-extra">
+      <input 
+        type="file" 
+        id="evidencia" 
+        class="hallazgo-file"
+        aria-label="Adjuntar imagen">
+      <label for="evidencia" class="hallazgo-upload">Adjuntar imagen</label>
+    </div>
+    <button type="submit" class="hallazgo-submit">Enviar reporte</button>
+  </form>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2025 Inspectia - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+</body>
+</html>
